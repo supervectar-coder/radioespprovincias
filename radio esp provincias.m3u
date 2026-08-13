@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://www.tdtchannels.com/epg/TV.xml.gz"
 #EXTINF:-1 radio="true" tvg-id="CanalSurFlamenco.Radio" tvg-logo="https://graph.facebook.com/FlamencoRadio/picture?width=200&height=200" group-title="Radio_Andalucía" tvg-name="Flamenco Radio",Flamenco Radio
 https://rtva-live-radio.flumotion.com/rtva/flamenco.mp3
 #EXTINF:-1 radio="true" tvg-id="RadioAndaluciaInformacion.Radio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/RadioAndaluc%C3%ADaInformaci%C3%B3n.png/240px-RadioAndaluc%C3%ADaInformaci%C3%B3n.png" group-title="Radio_Andalucía" tvg-name="Radio Andalucía Información",Radio Andalucía Información
